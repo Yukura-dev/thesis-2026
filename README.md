@@ -15,6 +15,23 @@ python -m pip check
 
 自動選択の優先順位は CUDA、Apple MPS、CPU です。CUDA では使用する PyTorch と互換性のあるドライバが必要です。データはその場で生成するため、動画のダウンロードは不要です。乱数・計算順・バックエンドを固定し、同一環境での再現を検証します。異なるデバイスや PyTorch のバージョン間でのビット一致は前提にしません。
 
+Windows では WSL2（Ubuntu 24.04）上で実行しました。RTX 5060 Ti、PyTorch 2.12.1+cu130 です。Smart App Control が有効な環境では、ネイティブの PyTorch DLL が読み込まれません。
+
+```sh
+uv python install 3.13.5 && uv venv -p 3.13.5 .venv && source .venv/bin/activate
+uv pip install torch==2.12.1 --index-url https://download.pytorch.org/whl/cu130
+grep -v '^torch' requirements.txt | uv pip install -r /dev/stdin
+```
+
+## 実験M　損失の平滑化
+
+```sh
+python smoothing_study.py --plan         # 170件の予定と完了数
+python smoothing_study.py                # 学習と評価。中断後も同じコマンドで再開し、終了時に表を出力
+python smoothing_study.py --export-only  # results/final_m/ の表・CSVだけを再生成
+python -m pytest -q tests/test_smoothing_study.py
+```
+
 ## 最終確認 J・K・L
 
 ```sh
