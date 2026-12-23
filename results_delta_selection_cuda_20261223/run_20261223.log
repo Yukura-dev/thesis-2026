@@ -1,0 +1,123 @@
+gap_selection: 60 configurations, 60 outstanding
+gap_selection gap=1 r=2 seed=0 l2 lr=0.003
+saved 83c6cd6aa6 velocity R²=-0.01739
+gap_selection gap=1 r=2 seed=1 l2 lr=0.003
+saved 3cd8318640 velocity R²=-0.02462
+gap_selection gap=1 r=2 seed=2 l2 lr=0.003
+saved cdec5a684b velocity R²=0.93950
+gap_selection gap=1 r=2 seed=3 l2 lr=0.003
+saved 7f1b17945e velocity R²=-0.02478
+gap_selection gap=1 r=2 seed=4 l2 lr=0.003
+saved cfd29962b7 velocity R²=-0.01452
+gap_selection gap=1 r=5 seed=0 l2 lr=0.003
+saved 2a9e19fbb6 velocity R²=0.16122
+gap_selection gap=1 r=5 seed=1 l2 lr=0.003
+saved 149ed5c4f5 velocity R²=0.01655
+gap_selection gap=1 r=5 seed=2 l2 lr=0.003
+saved 2e63cf1fd9 velocity R²=-0.01812
+gap_selection gap=1 r=5 seed=3 l2 lr=0.003
+saved ccdb5cb577 velocity R²=-0.01646
+gap_selection gap=1 r=5 seed=4 l2 lr=0.003
+saved 5e3095e8ae velocity R²=-0.01969
+gap_selection gap=1 r=8 seed=0 l2 lr=0.003
+saved ac0b8bc3a8 velocity R²=-0.01046
+gap_selection gap=1 r=8 seed=1 l2 lr=0.003
+saved a158a16774 velocity R²=-0.00875
+gap_selection gap=1 r=8 seed=2 l2 lr=0.003
+saved af0f12884c velocity R²=-0.00902
+gap_selection gap=1 r=8 seed=3 l2 lr=0.003
+saved 5041157c2d velocity R²=-0.01106
+gap_selection gap=1 r=8 seed=4 l2 lr=0.003
+saved 7fe356d3b8 velocity R²=-0.00995
+gap_selection gap=2 r=2 seed=0 l2 lr=0.003
+saved 83478eb733 velocity R²=0.05296
+gap_selection gap=2 r=2 seed=1 l2 lr=0.003
+saved 5185df0a33 velocity R²=0.05459
+gap_selection gap=2 r=2 seed=2 l2 lr=0.003
+saved ee75363d1d velocity R²=0.76622
+gap_selection gap=2 r=2 seed=3 l2 lr=0.003
+saved db95b0f652 velocity R²=0.48192
+gap_selection gap=2 r=2 seed=4 l2 lr=0.003
+saved 67e3a82c90 velocity R²=-0.02168
+gap_selection gap=2 r=5 seed=0 l2 lr=0.003
+saved d5b0e00d3f velocity R²=-0.00556
+gap_selection gap=2 r=5 seed=1 l2 lr=0.003
+saved 6d2f13c421 velocity R²=-0.00624
+gap_selection gap=2 r=5 seed=2 l2 lr=0.003
+saved 18d7c858e4 velocity R²=-0.00959
+gap_selection gap=2 r=5 seed=3 l2 lr=0.003
+saved cc2ba6f29c velocity R²=-0.00601
+gap_selection gap=2 r=5 seed=4 l2 lr=0.003
+saved fb11e20462 velocity R²=0.88812
+gap_selection gap=2 r=8 seed=0 l2 lr=0.003
+saved 900fab05d3 velocity R²=0.89848
+gap_selection gap=2 r=8 seed=1 l2 lr=0.003
+saved 7812c4fa4f velocity R²=-0.00283
+gap_selection gap=2 r=8 seed=2 l2 lr=0.003
+saved e34b925ea3 velocity R²=0.89760
+gap_selection gap=2 r=8 seed=3 l2 lr=0.003
+saved a2d61f51d3 velocity R²=0.00113
+gap_selection gap=2 r=8 seed=4 l2 lr=0.003
+saved 1483fd8fbb velocity R²=0.89466
+gap_selection gap=4 r=2 seed=0 l2 lr=0.003
+saved b307b7981a velocity R²=-0.02006
+gap_selection gap=4 r=2 seed=1 l2 lr=0.003
+saved b1009e8a19 velocity R²=0.14909
+gap_selection gap=4 r=2 seed=2 l2 lr=0.003
+saved e2c140c7b9 velocity R²=0.14770
+gap_selection gap=4 r=2 seed=3 l2 lr=0.003
+saved 085f06d931 velocity R²=-0.02176
+gap_selection gap=4 r=2 seed=4 l2 lr=0.003
+saved 82b9f6e216 velocity R²=-0.02157
+gap_selection gap=4 r=5 seed=0 l2 lr=0.003
+saved e981dc5159 velocity R²=0.78868
+gap_selection gap=4 r=5 seed=1 l2 lr=0.003
+saved a0606b2f04 velocity R²=0.82641
+gap_selection gap=4 r=5 seed=2 l2 lr=0.003
+saved 6e97c3437a velocity R²=0.79558
+gap_selection gap=4 r=5 seed=3 l2 lr=0.003
+saved 97dbbec97a velocity R²=0.83125
+gap_selection gap=4 r=5 seed=4 l2 lr=0.003
+saved 8d4b34ceed velocity R²=0.82288
+gap_selection gap=4 r=8 seed=0 l2 lr=0.003
+saved 1c5abb7d6f velocity R²=0.83400
+gap_selection gap=4 r=8 seed=1 l2 lr=0.003
+saved 1ec4f3709f velocity R²=0.83856
+gap_selection gap=4 r=8 seed=2 l2 lr=0.003
+saved 00ddeb3439 velocity R²=0.83395
+gap_selection gap=4 r=8 seed=3 l2 lr=0.003
+saved 9ddccd6a7a velocity R²=0.83168
+gap_selection gap=4 r=8 seed=4 l2 lr=0.003
+saved 170849b77e velocity R²=0.83080
+gap_selection gap=8 r=2 seed=0 l2 lr=0.003
+saved e0f776dc27 velocity R²=-0.02034
+gap_selection gap=8 r=2 seed=1 l2 lr=0.003
+saved 3b2a1c11be velocity R²=0.30667
+gap_selection gap=8 r=2 seed=2 l2 lr=0.003
+saved 8324a96c6d velocity R²=0.30594
+gap_selection gap=8 r=2 seed=3 l2 lr=0.003
+saved 29f1d3da3d velocity R²=-0.02240
+gap_selection gap=8 r=2 seed=4 l2 lr=0.003
+saved 7b27b94863 velocity R²=-0.02465
+gap_selection gap=8 r=5 seed=0 l2 lr=0.003
+saved 602581ab86 velocity R²=0.63279
+gap_selection gap=8 r=5 seed=1 l2 lr=0.003
+saved 15e18ce427 velocity R²=0.64297
+gap_selection gap=8 r=5 seed=2 l2 lr=0.003
+saved a6b56ee02d velocity R²=0.65405
+gap_selection gap=8 r=5 seed=3 l2 lr=0.003
+saved 6926e25bf5 velocity R²=0.61564
+gap_selection gap=8 r=5 seed=4 l2 lr=0.003
+saved 5c9b3ee70b velocity R²=0.71058
+gap_selection gap=8 r=8 seed=0 l2 lr=0.003
+saved a0da7bfe3b velocity R²=0.69785
+gap_selection gap=8 r=8 seed=1 l2 lr=0.003
+saved 28b6acd917 velocity R²=0.69575
+gap_selection gap=8 r=8 seed=2 l2 lr=0.003
+saved 468c3d5775 velocity R²=0.69669
+gap_selection gap=8 r=8 seed=3 l2 lr=0.003
+saved 2d6107136f velocity R²=0.69380
+gap_selection gap=8 r=8 seed=4 l2 lr=0.003
+saved 25ebaf9bff velocity R²=0.69528
+selected gap: None
+elapsed 1611.7 s
